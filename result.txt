@@ -1,0 +1,255 @@
+Afghanistan	--->	231539.0
+Africa	--->	13135066.0
+Albania	--->	334863.0
+Algeria	--->	272010.0
+American Samoa	--->	8359.0
+Andorra	--->	48015.0
+Angola	--->	107084.0
+Anguilla	--->	3904.0
+Antigua and Barbuda	--->	9106.0
+Argentina	--->	10094643.0
+Armenia	--->	451426.0
+Aruba	--->	44224.0
+Asia	--->	301326093.0
+Australia	--->	11769858.0
+Austria	--->	6081287.0
+Azerbaijan	--->	834470.0
+Bahamas	--->	38084.0
+Bahrain	--->	696614.0
+Bangladesh	--->	2047297.0
+Barbados	--->	110375.0
+Belarus	--->	994037.0
+Belgium	--->	4855952.0
+Belize	--->	71381.0
+Benin	--->	28036.0
+Bermuda	--->	18860.0
+Bhutan	--->	62697.0
+Bolivia	--->	1211716.0
+Bonaire Sint Eustatius and Saba	--->	11922.0
+Bosnia and Herzegovina	--->	403565.0
+Botswana	--->	330417.0
+Brazil	--->	37519960.0
+British Virgin Islands	--->	7392.0
+Brunei	--->	342802.0
+Bulgaria	--->	1327689.0
+Burkina Faso	--->	22109.0
+Burundi	--->	54546.0
+Cambodia	--->	139085.0
+Cameroon	--->	125137.0
+Canada	--->	4774222.0
+Cape Verde	--->	64474.0
+Cayman Islands	--->	31472.0
+Central African Republic	--->	15440.0
+Chad	--->	7698.0
+Chile	--->	5345008.0
+China	--->	99329249.0
+Colombia	--->	6393550.0
+Comoros	--->	9109.0
+Congo	--->	25213.0
+Cook Islands	--->	7203.0
+Costa Rica	--->	1230653.0
+Cote d'Ivoire	--->	88384.0
+Croatia	--->	1309728.0
+Cuba	--->	1115043.0
+Curacao	--->	45883.0
+Cyprus	--->	681110.0
+Czechia	--->	4756085.0
+Democratic Republic of Congo	--->	99338.0
+Denmark	--->	3433033.0
+Djibouti	--->	15690.0
+Dominica	--->	16038.0
+Dominican Republic	--->	661180.0
+Ecuador	--->	1062896.0
+Egypt	--->	516023.0
+El Salvador	--->	201853.0
+England	--->	None
+Equatorial Guinea	--->	17130.0
+Eritrea	--->	10189.0
+Estonia	--->	609520.0
+Eswatini	--->	75191.0
+Ethiopia	--->	501117.0
+Europe	--->	252013370.0
+European Union	--->	185525362.0
+Faeroe Islands	--->	34658.0
+Falkland Islands	--->	1923.0
+Fiji	--->	69047.0
+Finland	--->	1499712.0
+France	--->	38997490.0
+French Guiana	--->	98041.0
+French Polynesia	--->	79254.0
+Gabon	--->	49051.0
+Gambia	--->	12626.0
+Georgia	--->	1855289.0
+Germany	--->	38437756.0
+Ghana	--->	171834.0
+Gibraltar	--->	20550.0
+Greece	--->	5611832.0
+Greenland	--->	11971.0
+Grenada	--->	19693.0
+Guadeloupe	--->	203235.0
+Guam	--->	52287.0
+Guatemala	--->	1250319.0
+Guernsey	--->	35326.0
+Guinea	--->	38572.0
+Guinea-Bissau	--->	9614.0
+Guyana	--->	74129.0
+Haiti	--->	34509.0
+High income	--->	428194364.0
+Honduras	--->	472755.0
+Hong Kong	--->	None
+Hungary	--->	2229538.0
+Iceland	--->	209878.0
+India	--->	45026139.0
+Indonesia	--->	6828268.0
+Iran	--->	7626527.0
+Iraq	--->	2465545.0
+Ireland	--->	1732675.0
+Isle of Man	--->	38008.0
+Israel	--->	4841558.0
+Italy	--->	26699442.0
+Jamaica	--->	156704.0
+Japan	--->	33803572.0
+Jersey	--->	66391.0
+Jordan	--->	1746997.0
+Kazakhstan	--->	1503205.0
+Kenya	--->	344094.0
+Kiribati	--->	5085.0
+Kosovo	--->	274279.0
+Kuwait	--->	667026.0
+Kyrgyzstan	--->	88953.0
+Laos	--->	218917.0
+Latvia	--->	977701.0
+Lebanon	--->	1239904.0
+Lesotho	--->	36135.0
+Liberia	--->	8090.0
+Libya	--->	507269.0
+Liechtenstein	--->	21571.0
+Lithuania	--->	1361865.0
+Low income	--->	2325993.0
+Lower middle income	--->	97510022.0
+Luxembourg	--->	390788.0
+Macao	--->	None
+Madagascar	--->	68475.0
+Malawi	--->	89168.0
+Malaysia	--->	5269967.0
+Maldives	--->	186694.0
+Mali	--->	33164.0
+Malta	--->	121283.0
+Marshall Islands	--->	16138.0
+Martinique	--->	230354.0
+Mauritania	--->	63809.0
+Mauritius	--->	324332.0
+Mayotte	--->	42027.0
+Mexico	--->	7702809.0
+Micronesia (country)	--->	26547.0
+Moldova	--->	633670.0
+Monaco	--->	17181.0
+Mongolia	--->	1011456.0
+Montenegro	--->	251280.0
+Montserrat	--->	1403.0
+Morocco	--->	1278844.0
+Mozambique	--->	233731.0
+Myanmar	--->	641730.0
+Namibia	--->	172264.0
+Nauru	--->	5393.0
+Nepal	--->	1003450.0
+Netherlands	--->	8633769.0
+New Caledonia	--->	80064.0
+New Zealand	--->	2475546.0
+Nicaragua	--->	16116.0
+Niger	--->	9515.0
+Nigeria	--->	267173.0
+Niue	--->	993.0
+North America	--->	124520464.0
+North Korea	--->	None
+North Macedonia	--->	350499.0
+Northern Cyprus	--->	None
+Northern Ireland	--->	None
+Northern Mariana Islands	--->	14341.0
+Norway	--->	1506086.0
+Oceania	--->	14741706.0
+Oman	--->	399449.0
+Pakistan	--->	1580631.0
+Palau	--->	6265.0
+Palestine	--->	703228.0
+Panama	--->	1042567.0
+Papua New Guinea	--->	46864.0
+Paraguay	--->	736275.0
+Peru	--->	4536733.0
+Philippines	--->	4173631.0
+Pitcairn	--->	4.0
+Poland	--->	6653365.0
+Portugal	--->	5641992.0
+Puerto Rico	--->	1252713.0
+Qatar	--->	514524.0
+Reunion	--->	494595.0
+Romania	--->	3519108.0
+Russia	--->	23774451.0
+Rwanda	--->	133208.0
+Saint Barthelemy	--->	5507.0
+Saint Helena	--->	2166.0
+Saint Kitts and Nevis	--->	6607.0
+Saint Lucia	--->	30215.0
+Saint Martin (French part)	--->	12324.0
+Saint Pierre and Miquelon	--->	3426.0
+Saint Vincent and the Grenadines	--->	9674.0
+Samoa	--->	16962.0
+San Marino	--->	25292.0
+Sao Tome and Principe	--->	6734.0
+Saudi Arabia	--->	841469.0
+Scotland	--->	None
+Senegal	--->	89050.0
+Serbia	--->	2583470.0
+Seychelles	--->	51220.0
+Sierra Leone	--->	7779.0
+Singapore	--->	2994295.0
+Sint Maarten (Dutch part)	--->	11051.0
+Slovakia	--->	1877065.0
+Slovenia	--->	1355444.0
+Solomon Islands	--->	25954.0
+Somalia	--->	27334.0
+South Africa	--->	4072636.0
+South America	--->	68751186.0
+South Korea	--->	34571873.0
+South Sudan	--->	18819.0
+Spain	--->	13980340.0
+Sri Lanka	--->	672745.0
+Sudan	--->	63993.0
+Suriname	--->	82506.0
+Sweden	--->	2749793.0
+Switzerland	--->	4450977.0
+Syria	--->	57423.0
+Taiwan	--->	None
+Tajikistan	--->	17786.0
+Tanzania	--->	43223.0
+Thailand	--->	4765718.0
+Timor	--->	23460.0
+Togo	--->	39527.0
+Tokelau	--->	80.0
+Tonga	--->	16950.0
+Trinidad and Tobago	--->	191496.0
+Tunisia	--->	1153361.0
+Turkey	--->	17004677.0
+Turkmenistan	--->	None
+Turks and Caicos Islands	--->	6713.0
+Tuvalu	--->	2943.0
+Uganda	--->	171890.0
+Ukraine	--->	5521032.0
+United Arab Emirates	--->	1067030.0
+United Kingdom	--->	24892903.0
+United States	--->	103436829.0
+United States Virgin Islands	--->	25389.0
+Upper middle income	--->	245250937.0
+Uruguay	--->	1041111.0
+Uzbekistan	--->	175081.0
+Vanuatu	--->	12019.0
+Vatican	--->	26.0
+Venezuela	--->	552695.0
+Vietnam	--->	11624000.0
+Wales	--->	None
+Wallis and Futuna	--->	3550.0
+Western Sahara	--->	None
+World	--->	774493392.0
+Yemen	--->	11945.0
+Zambia	--->	349304.0
+Zimbabwe	--->	266265.0
